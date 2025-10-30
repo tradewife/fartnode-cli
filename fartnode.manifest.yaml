@@ -1,0 +1,26 @@
+name: ExampleProject
+slug: example
+repo: https://github.com/you/example
+description: Autonomous micro-business shipped via FARTNODE.
+
+token:
+  standard: pumpfun
+  policy:
+    model: creator_fee
+    fee_bps: 150
+    burn_pct_of_fee: 50
+
+launch:
+  adapter: pumpfun
+  options:
+    bundle_buys: 25
+    dry_run: true
+
+llm:
+  provider: openrouter
+  model: openai/gpt-4o-mini
+  max_tokens: 512
+  temperature: 0.6
+
+socials:
+  twitter: "@example"

@@ -1,0 +1,3 @@
+[submodule "external/eliza-knowledge"]
+	path = external/eliza-knowledge
+	url = https://github.com/elizaOS/knowledge
